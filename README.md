@@ -6,3 +6,7 @@
 
 ![Alt text](https://github.com/niteshkrjha/midterm-project/blob/main/screenshot%20midterm_project-2b.png)
 
+![Alt text](https://github.com/niteshkrjha/midterm-project/blob/main/Screenshot%20Project%201.png)
+
+
+
